@@ -44,6 +44,7 @@ sudo ./dbench start
 After this steps go to the ``http://localhost:8000``
 
 If you have some problems after restart the pc run this commands:
-
-1. sudo ./dbench setup docker 
-2. sudo ./dbench use production.local
+```
+sudo ./dbench setup docker 
+sudo ./dbench use production.local
+```
