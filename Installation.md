@@ -38,8 +38,9 @@ sudo ./dbench --site production.local install-app erpnext
 sudo ./dbench use production.local
 ```
 ### 7. Start the project 
+```
 sudo ./dbench start
-
+```
 After this steps go to the ``http://localhost:8000``
 
 If you have some problems after restart the pc run this commands:
