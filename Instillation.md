@@ -1,33 +1,48 @@
-Url to install Docker 
+Preliminar Steps
 
+### 1. Install Docker 
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
-Url to install Docker Compose 
-
+### 2. Install Docker Compose 
 https://docs.docker.com/compose/install/
 
-Setup Image git clone 
-
+### 3. Setup docker image 
 https://github.com/frappe/frappe_docker.git
 
-change to the address 
+## Now config Frappe with docker
+
+### 1. Go to the frappe image dir
+```
 cd frappe_docker/
-
-Running docker 
-sudo docker-compose up sudo ./dbench setup docker sudo ./dbench init sudo ./dbench setup hosts
-
-Create a new site 
+```
+### 2. Running docker 
+```
+sudo ./dbench setup docker 
+sudo ./dbench init 
+sudo ./dbench setup hosts
+```
+### 3. Create a new site 
+```
 sudo ./dbench new-site production.local
-
-add an app 
+```
+### 4. Download the app from repo
+```
 sudo ./dbench get-app erpnext https://github.com/Grintsys/Leaf.git
-
-install app 
+```
+### 5. Install app 
+```
 sudo ./dbench --site production.local install-app erpnext
-
-Command to select the project that will be used 
+```
+### 6. Set the default enviroment 
+```
 sudo ./dbench use production.local
-
-Start the project 
-
+```
+### 7. Start the project 
 sudo ./dbench start
+
+After this steps go to the ``http://localhost:8000``
+
+If you have some problems after restart the pc run this commands:
+
+1. sudo ./dbench setup docker 
+2. sudo ./dbench user production.local
