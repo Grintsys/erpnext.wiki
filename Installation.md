@@ -23,25 +23,34 @@ cd frappe_docker/
 ```
 sudo ./dbench setup docker 
 sudo ./dbench init 
-sudo ./dbench setup hosts
 ```
 ### 4. Create a new site 
 ```
 sudo ./dbench new-site production.local
+sudo ./dbench setup hosts
 ```
-### 5. Download the app from repo
+### 5. Download the repository ERPNext Fork
 ```
 sudo ./dbench get-app erpnext https://github.com/Grintsys/Leaf.git
 ```
-### 6. Install app 
+### 6. Install app ERPNext 
 ```
 sudo ./dbench --site production.local install-app erpnext
 ```
-### 7. Set the default enviroment 
+
+### 7.Download the repository leaf-develop
+```
+sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf-Develop.git
+```
+### 8. Install app leaf-develop
+```
+sudo ./dbench --site production.local install-app leaf-develop
+```
+### 9. Set the default enviroment 
 ```
 sudo ./dbench use production.local
 ```
-### 8. Start the project 
+### 10. Start the project 
 ```
 sudo ./dbench start
 ```
