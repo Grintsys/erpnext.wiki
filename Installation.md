@@ -54,6 +54,11 @@ sudo ./dbench use production.local
 ```
 sudo ./dbench start
 ```
+
+### Update site
+```
+sudo ./dbench update
+```
 After this steps go to the ``http://localhost:8000``
 
 If you have some problems after restart the pc run this commands:
