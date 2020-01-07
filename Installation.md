@@ -7,13 +7,13 @@ https://docs.docker.com/install/linux/docker-ce/ubuntu/
 https://docs.docker.com/compose/install/
 
 ### 3. Setup docker image
-https://github.com/frappe/frappe_docker.git
+https://github.com/Grintsys/frappe_docker
 
 ## Now config Frappe with docker
 
 ### 1. Clone repository for frappe
 ```
-git clone https://github.com/frappe/frappe_docker.git
+git clone https://github.com/Grintsys/frappe_docker.git
 ```
 ### 2. Go to the frappe image dir
 ```
