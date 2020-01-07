@@ -46,7 +46,7 @@ sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf-Develop.
 ```
 ### 8. Install app leaf-develop
 ```
-sudo ./dbench --site production.local install-app leaf-develop
+sudo ./dbench --site production.local install-app leaf_develop
 ```
 ### 9. Set the default enviroment 
 ```
