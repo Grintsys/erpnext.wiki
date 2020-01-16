@@ -6,9 +6,6 @@ https://docs.docker.com/install/linux/docker-ce/ubuntu/
 ### 2. Install Docker Compose 
 https://docs.docker.com/compose/install/
 
-### 3. Setup docker image
-https://github.com/Grintsys/frappe_docker
-
 ## Now config Frappe with docker
 
 ### 1. Clone repository for frappe
@@ -32,7 +29,7 @@ sudo ./dbench setup hosts
 ### 5. Download the repository ERPNext Fork
 ```
 sudo ./dbench get-app erpnext https://github.com/Grintsys/Leaf.git
-*branch develop*
+*branch v12*
 ```
 ### 6. Install app ERPNext 
 ```
