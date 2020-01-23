@@ -28,7 +28,7 @@ sudo ./dbench setup hosts
 ```
 ### 5. Download the repository ERPNext Fork
 ```
-sudo ./dbench get-app erpnext https://github.com/Grintsys/Leaf.git
+sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf.git
 *branch v12*
 ```
 ### 6. Install app ERPNext 
