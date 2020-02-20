@@ -25,25 +25,25 @@ sudo ./dbench init
 ```
 sudo ./dbench new-site production.local
 sudo ./dbench setup hosts
-```
-### 5. Download the repository ERPNext Fork
-```
-sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf.git
-*branch v12*
-```
-### 6. Install app ERPNext 
-```
-sudo ./dbench --site production.local install-app erpnext
-```
 
-### 7.Download the repository leaf-develop
+### 5.Download the repository leaf-develop
 ```
 sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf-Develop.git
 *branch master*
 ```
-### 8. Install app leaf-develop
+### 6. Install app leaf-develop
 ```
 sudo ./dbench --site production.local install-app leaf_develop
+```
+### 7. Download the repository ERPNext Fork
+```
+sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf.git
+*branch v12*
+```
+### 8. Install app ERPNext 
+```
+sudo ./dbench --site production.local install-app erpnext
+```
 ```
 ### 9. Set the default enviroment 
 ```
