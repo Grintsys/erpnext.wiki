@@ -45,7 +45,6 @@ sudo ./dbench get-app erpnext https://github.com/Grintsys/GRINTSYS.Leaf.git
 ```
 sudo ./dbench --site production.local install-app erpnext
 ```
-```
 ### 9. Set the default enviroment 
 ```
 sudo ./dbench use production.local
