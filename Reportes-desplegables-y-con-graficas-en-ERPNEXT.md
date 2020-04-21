@@ -53,3 +53,88 @@ data : [
 	{'indent': 0.0, 'movement_type': 'Honorarios Medicos'},
 	{'item': 'Honorario medico victor rapalo', 'indent': 1.0, 'date': datetime.date(2020, 4, 2), 	'quantity': 1, 'movement_type': 'AS-MH-2020-00001'}
 ]
+
+# Message
+
+### Este campo solo es en caso de mostrar un mensaje en una tabla, el campo puede quedar sin ningun valor a la hora de declararlo, no hay problema alguno con eso.
+
+### Ejemplo:
+
+### message : None
+
+# Chart
+
+### Esta variable contiene un arreglo con el cual se pueden dibujar multiples graficas, ya sea de barras, lineales, de pastel entre otros.
+
+### Ejemplo grafica de barras con un solo valor por label:
+
+chart : {
+	'data': {
+			'labels': ['Requisiciones', 'Retorno de requisiciones', 'Honorarios Medicos'],
+			'datasets': [
+				{
+					'values': [2, 1, 1]
+				}
+			]
+	},
+	'type': 'bar'
+}
+
+### Ejemplo grafico de barras con mas de un valor por label:
+
+chart = {
+	'data': {
+		'labels': [2020-04-01,  2020-04-02],
+		'datasets': [
+				{
+					'values': [1, 1],
+					'name':  'Requisiciones'
+				},
+				{
+					'values': [1, 0],
+					'name': 'Retorno de requisiciones'
+				},
+				{
+					'values': [0, 1],
+					'name': 'Honorarios Medicos'}
+		]
+	},
+	'type': 'bar',
+}
+
+### Ejemplo grafico de lineas con mas de un valor por label:
+
+chart = {
+	'data': {
+		'labels': [2020-04-01,  2020-04-02],
+		'datasets': [
+				{
+					'values': [1, 1],
+					'name':  'Requisiciones'
+				},
+				{
+					'values': [1, 0],
+					'name': 'Retorno de requisiciones'
+				},
+				{
+					'values': [0, 1],
+					'name': 'Honorarios Medicos'}
+		]
+	},
+	'type': 'line',
+}
+
+### Ejemplo de grafico de pastel:
+
+chart ={
+	'data': {
+		'labels': ['Requisiciones', 'Retorno de requisciones', 'Honorarios Medicos', 'Avances', 			'Retorno de avances'],
+		'datasets': [
+				{
+					'values': [6785.0, 1995.0, 1500.0, 1500.0, 800.0]
+				}
+		]
+	},
+	'type': 'pie'
+}
+
