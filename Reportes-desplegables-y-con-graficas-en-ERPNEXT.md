@@ -1,4 +1,5 @@
 # Columnas
+
 ### Definir un JSON para las columnas, el json lleva la misma estructura de un campo de cualquier Doctype comun y corriente.
 
 ### Ejemplo:
