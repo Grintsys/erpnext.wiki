@@ -4,26 +4,26 @@
 
 ### Ejemplo:
 
-columns = [
-	{
-		"fieldname": "movement_type",
-		"fieldtype": "Data",
-		"label": "Movement Type",
-	},
-	{
-		"fieldname": "date",
-		"fieldtype": "date",
-		"label": "Date"
-	},
-	{
-		"fieldname": "item",
-		"fieldtype": "Data",
-		"label": "Item",
-	},
-	{
-		"fieldname": "quantity",
-		"fieldtype": "Int",
-		"label": "Quantity",
-	}
-]
+### columns = [
+### 	{
+### 		"fieldname": "movement_type",
+### 		"fieldtype": "Data",
+### 		"label": "Movement Type",
+### 	},
+### 	{
+### 		"fieldname": "date",
+### 		"fieldtype": "date",
+### 		"label": "Date"
+### 	},
+### 	{
+### 		"fieldname": "item",
+### 		"fieldtype": "Data",
+### 		"label": "Item",
+### 	},
+### 	{
+### 		"fieldname": "quantity",
+### 		"fieldtype": "Int",
+### 		"label": "Quantity",
+### 	}
+### ]
 
