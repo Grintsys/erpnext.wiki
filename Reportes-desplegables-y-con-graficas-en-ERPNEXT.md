@@ -54,6 +54,9 @@ data : [
 	{'item': 'Honorario medico victor rapalo', 'indent': 1.0, 'date': datetime.date(2020, 4, 2), 	'quantity': 1, 'movement_type': 'AS-MH-2020-00001'}
 ]
 
+### Estos ejemplos dibujan la tabla siguiente:
+![](https://gersonc.neocities.org/Image%20ERPNEXT/1.png)
+
 # Message
 
 ### Este campo solo es en caso de mostrar un mensaje en una tabla, el campo puede quedar sin ningun valor a la hora de declararlo, no hay problema alguno con eso.
