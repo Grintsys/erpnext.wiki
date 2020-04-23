@@ -62,9 +62,9 @@ data : [
 ### Este campo solo es en caso de mostrar un mensaje en una tabla, el campo puede quedar sin ningun valor a la hora de declararlo, no hay problema alguno con eso.
 
 ### Ejemplo:
-
-### message : None
-
+```
+message : None
+```
 # Chart
 
 ### Esta variable contiene un arreglo con el cual se pueden dibujar multiples graficas, ya sea de barras, lineales, de pastel entre otros.
