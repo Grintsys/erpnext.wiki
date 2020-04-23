@@ -1,3 +1,5 @@
+# Preparar ambiente de ERPNEXT
+
 ## Para desarrolladores después de instalar todo el ambiente hacer lo siguiente:
 
 ## Ubicarse en la carpeta Erpnext
@@ -23,6 +25,8 @@ git branch
 ## Ubicarse en la branch de desarrollo
 
 git checkout Development_Leaf
+
+# Preparar ambiente de LEAF
 
 ## Ubicarse en la capeta de Leaf Develop
 
