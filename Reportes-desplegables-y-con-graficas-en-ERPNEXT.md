@@ -3,7 +3,7 @@
 ### Definir un JSON para las columnas, el json lleva la misma estructura de un campo de cualquier Doctype comun y corriente.
 
 ### Ejemplo:
-
+```
 columns = [
 	{
 		"fieldname": "movement_type",
@@ -26,7 +26,7 @@ columns = [
 		"label": "Quantity",
 	}
 ]
-
+```
 # DATA
 
 ### Para agregar registros se debe de hacer conforme estan estructuradas las columnas, cada registro lleva la estructura d un JSON, segun lo quiere ordenar.
@@ -34,7 +34,7 @@ columns = [
 ### Para poder agregar jerarquias y que se vaya desplegando los registros se usa un campo llamado indent en donde entre mas bajo sea el numero, tiene una jerarquia mayor.
 
 ### Ejemplo:
-
+```
 data : [
 	{'indent': 0.0, 'movement_type': 'Requisiciones'},
 	{'indent': 1.0, 'date': datetime.date(2020, 4, 1), 'movement_type': 'INV-REQ-2020-00001'},
@@ -53,7 +53,7 @@ data : [
 	{'indent': 0.0, 'movement_type': 'Honorarios Medicos'},
 	{'item': 'Honorario medico victor rapalo', 'indent': 1.0, 'date': datetime.date(2020, 4, 2), 	'quantity': 1, 'movement_type': 'AS-MH-2020-00001'}
 ]
-
+```
 ### Este ejemplo dibuja la tabla siguiente:
 ![](https://gersonc.neocities.org/Image%20ERPNEXT/1.png)
 
@@ -70,7 +70,7 @@ data : [
 ### Esta variable contiene un arreglo con el cual se pueden dibujar multiples graficas, ya sea de barras, lineales, de pastel entre otros.
 
 ### Ejemplo grafica de barras con un solo valor por label:
-
+```
 chart : {
 	'data': {
 			'labels': ['Requisiciones', 'Retorno de requisiciones', 'Honorarios Medicos'],
@@ -82,12 +82,12 @@ chart : {
 	},
 	'type': 'bar'
 }
-
+```
 ### Dibuja la siguiente grafica:
 ![](https://gersonc.neocities.org/Image%20ERPNEXT/2.png)
 
 ### Ejemplo grafico de barras con mas de un valor por label:
-
+```
 chart = {
 	'data': {
 		'labels': [2020-04-01,  2020-04-02],
@@ -107,12 +107,12 @@ chart = {
 	},
 	'type': 'bar',
 }
-
+```
 ### Dibuja el siguiente grafico:
 ![](https://gersonc.neocities.org/Image%20ERPNEXT/3.png)
 
 ### Ejemplo grafico de lineas con mas de un valor por label:
-
+```
 chart = {
 	'data': {
 		'labels': [2020-04-01,  2020-04-02],
@@ -132,11 +132,12 @@ chart = {
 	},
 	'type': 'line',
 }
+```
 ### Dibuja el siguiente grafico:
 ![](https://gersonc.neocities.org/Image%20ERPNEXT/4.png)
 
 ### Ejemplo de grafico de pastel:
-
+```
 chart ={
 	'data': {
 		'labels': ['Requisiciones', 'Retorno de requisciones', 'Honorarios Medicos', 'Avances', 			'Retorno de avances'],
@@ -148,6 +149,6 @@ chart ={
 	},
 	'type': 'pie'
 }
-
+```
 ### Esto dibuja la siguiente grafica:
 ![](https://gersonc.neocities.org/Image%20ERPNEXT/5.png)
