@@ -49,5 +49,6 @@ git fetch upstream
 git branch
 ```
 ## Ubicarse en la branch de desarrollo
-
+```
 git checkout Develop-Leaf
+```
