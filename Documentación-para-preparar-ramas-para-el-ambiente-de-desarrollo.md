@@ -52,3 +52,7 @@ git branch
 ```
 git checkout Develop-Leaf
 ```
+## Para una mejor compilación del proyecto correr:
+```
+sudo ./dbench migrate
+```
