@@ -17,24 +17,29 @@ LC_ALL=en_US.UTF-8
 LC_CTYPE=en_US.UTF-8
 LANG=en_US.UTF-8
 ```
-
+### 3. Reboot VM
 sudo reboot
 
-### 3. Download this script
+### 4. Download this script
 ```
 wget https://raw.githubusercontent.com/Grintsys/GRINTSYS.ERPLEFTINSTALLSCRIPT/master/install.py
 ```
 
-### 3. (Recommended but not mandatory) Create a new user
+### 5. (Recommended but not mandatory) Create a new user
 ```
  sudo adduser leaf
  sudo usermod -aG sudo leaf
 ```
 
-### 3. Sign-In that with that user
-`ssh leaf@SERVER_IP`
-
-### 4. Run script with an user with sudo priviledges:
+### 6. Run script with an user with sudo priviledges:
 ```
 sudo python3 install.py --production --user leaf --site production.local --erpnext-repo-url https://github.com/Grintsys/GRINTSYS.Leaf.git
 ```
+
+## Recommended to see the log in real-time with the command:
+Example: Logs are saved under /tmp/logs/easy-install__2020-10-04__09-04.log
+```
+tail -f /tmp/logs/logname.log
+```
+
+
