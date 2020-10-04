@@ -16,5 +16,5 @@ wget https://raw.githubusercontent.com/Grintsys/GRINTSYS.ERPLEFTINSTALLSCRIPT/ma
 
 ### 4. Run script with an user with sudo priviledges:
 ```
-sudo python3 install.py --production --user leaf --site production.local --erpnext-repo-url https://github.com/Grintsys/GRINTSYS.Leaf.git --erpnext-branch v12
+sudo python3 install.py --production --site production.local --erpnext-repo-url https://github.com/Grintsys/GRINTSYS.Leaf.git
 ```
