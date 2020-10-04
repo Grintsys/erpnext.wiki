@@ -1,11 +1,17 @@
-Preliminary Steps
+Requisites:
+Ubuntu 18.04 LTS
 
-### 1. Download this script
+### 1. Prepare environtment
+```
+sudo localectl set-keymap us && sudo localectl set-locale LANG=en_US.utf8
+```
+
+### 2. Download this script
 ```
 wget https://raw.githubusercontent.com/Grintsys/GRINTSYS.ERPLEFTINSTALLSCRIPT/master/install.py
 ```
 
-### 2. (Recommended but not mandatory) Create a new user
+### 3. (Recommended but not mandatory) Create a new user
 ```
  sudo adduser leaf
  sudo usermod -aG sudo leaf
@@ -16,5 +22,5 @@ wget https://raw.githubusercontent.com/Grintsys/GRINTSYS.ERPLEFTINSTALLSCRIPT/ma
 
 ### 4. Run script with an user with sudo priviledges:
 ```
-sudo python3 install.py --production --site production.local --erpnext-repo-url https://github.com/Grintsys/GRINTSYS.Leaf.git
+sudo python3 install.py --production --user leaf --site production.local --erpnext-repo-url https://github.com/Grintsys/GRINTSYS.Leaf.git
 ```
