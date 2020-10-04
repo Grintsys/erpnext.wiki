@@ -6,7 +6,21 @@ Ubuntu 18.04 LTS
 sudo localectl set-keymap us && sudo localectl set-locale LANG=en_US.utf8
 ```
 
-### 2. Download this script
+### 2. Edit Environtment
+```
+sudo nano /etc/environment
+```
+
+*File /etc/environment*
+```
+LC_ALL=en_US.UTF-8
+LC_CTYPE=en_US.UTF-8
+LANG=en_US.UTF-8
+```
+
+sudo reboot
+
+### 3. Download this script
 ```
 wget https://raw.githubusercontent.com/Grintsys/GRINTSYS.ERPLEFTINSTALLSCRIPT/master/install.py
 ```
