@@ -1,6 +1,9 @@
 Requisites:
 Ubuntu 18.04 LTS
 
+Recommended Specs:
+4GB RAM and 2CPU
+
 ### 1. Prepare environtment
 ```
 sudo localectl set-keymap us && sudo localectl set-locale LANG=en_US.utf8
