@@ -46,7 +46,6 @@ tail -f /tmp/logs/logname.log
 ```
 ### 7. GET Extra Modules:
 ```
-```
 cd frappe-bench
 sudo bench get-app leaf_develop https://github.com/Grintsys/GRINTSYS.Leaf-Develop.git
 ```
