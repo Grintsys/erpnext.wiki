@@ -44,5 +44,13 @@ Example: Logs are saved under /tmp/logs/easy-install__2020-10-04__09-04.log
 ```
 tail -f /tmp/logs/logname.log
 ```
-
+### 7. GET Extra Modules:
+```
+```cd frappe-bench
+sudo bench get-app leaf_develop https://github.com/Grintsys/GRINTSYS.Leaf-Develop.git
+```
+### 8. Install Extra Modules:
+```
+sudo bench --site production.local install-app leaf_develop
+```
 
