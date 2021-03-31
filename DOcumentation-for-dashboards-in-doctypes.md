@@ -28,3 +28,6 @@ def get_data():
                  ]
          }
 ```
+
+### It is shown as follows:
+![](https://gersonc.neocities.org/Image%20ERPNEXT/example_dashboard.png)
