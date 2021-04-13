@@ -17,8 +17,30 @@ def is_whitelisted(method):
 				if isinstance(value, string_types):
 					frappe.form_dict[key] = frappe.utils.sanitize_html(value)
 
-	# else:
-	# 	if not method in frappe.whitelisted:
-	# 		frappe.msgprint(_("Not permitted"))
-	# 		raise frappe.PermissionError('Not Allowed, {0}'.format(method))
+	else:
+	      if not method in frappe.whitelisted:
+		frappe.msgprint(_("Not permitted"))
+		raise frappe.PermissionError('Not Allowed, {0}'.format(method))
+```
+### 2. Replace by
+
+```
+def is_whitelisted(method):
+	# check if whitelisted
+	if frappe.session['user'] == 'Guest':
+		if (method not in frappe.guest_methods):
+			frappe.msgprint(_("Not permitted"))
+			raise frappe.PermissionError('Not Allowed, {0}'.format(method))
+
+		if method not in frappe.xss_safe_methods:
+			# strictly sanitize form_dict
+			# escapes html characters like <> except for predefined tags like a, b, ul etc.
+			for key, value in frappe.form_dict.items():
+				if isinstance(value, string_types):
+					frappe.form_dict[key] = frappe.utils.sanitize_html(value)
+
+	else:
+	      if not method in frappe.whitelisted:
+		frappe.msgprint(_("Not permitted"))
+		raise frappe.PermissionError('Not Allowed, {0}'.format(method))
 ```
