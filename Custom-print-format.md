@@ -54,6 +54,8 @@ Para obtener valores con formato de fecha y moneda, use, doc.get_formatted("fiel
 
 Para cadenas traducibles, utilice {{ _("This string is translated") }}
 
+Para acceder a elementos del doctype utilice doc.fieldname
+
 ### **Primeros pasos**
 
 Declaraciones {% … %}
@@ -63,3 +65,38 @@ Expresiones {{…}}
 Comentarios {#… #}
 
 Declaraciones de línea #… ##
+
+**Agrupar items en una tabla**
+
+    <table class="table table-bordered table-condensed">
+	<thead>
+		<tr>
+			<th width="40%">{{ _("Item") }}</th>
+			<th width="30%" class="text-right">{{ _("Qty") }}</th>
+			<th width="30%" class="text-right">{{ _("Price") }}</th>
+			<th width="30%" class="text-right">{{ _("Amount") }}</th>
+		</tr>
+	</thead>
+	<tbody>
+	{% for group in doc.items | groupby("item_code") %}
+    {% set group_count = group.list|length %}
+    {% set count = 1 %}
+    {% set item_desc = [] %}
+        {% for item in group.list %}
+            {% if count == 1 -%}
+                {% set _ = item_desc.append(item.item_name) %}
+            {%- endif %}
+            {% set count = count + 1 %}
+        {%- endfor %}
+        <tr>
+            <td style="width: 35%; text-align: left;">{{ group.grouper }} - {{ item_desc[0] }}</td>
+            {% set tot_qty = group.list|sum(attribute='qty') %}
+            {% set tot_amt = group.list|sum(attribute='net_amount') %}
+            {% set avg_rate = tot_amt / tot_qty %}
+            <td style="width: 15%; text-align: right;">{{ (tot_qty | round(2)|string).rstrip('0').rstrip('.') }} </td>
+            <td style="width: 15%; text-align: right;">{{ "{:,.2f}".format(avg_rate) }} </td>
+           <td style="width: 25%; text-align: right;">{{ "{:,.2f}".format(tot_amt) }}</td>
+        </tr>
+	{%- endfor %}
+	</tbody>
+    </table>
