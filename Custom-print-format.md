@@ -1,0 +1,52 @@
+Los formatos de impresión se proporcionan en el lado del servidor utilizando el lenguaje de plantillas Jinja . Todos los formularios tienen acceso al objeto doc que contiene información sobre el documento que se está formateando. También puede acceder a utilidades comunes a través del módulo frappe. Para aprovechar el soporte al crear un formato de impresión basado en HTML, puede consultar el foro de la comunidad ERPNext o comenzar una nueva publicación para su consulta. Para el estilo, se proporciona Bootstrap CSS Framework y puede disfrutar de la gama completa de clases.
+
+**# Ejemplo**
+
+`<h3>{{ doc.select_print_heading or "Invoice" }}</h3>
+    <div class="row">
+        <div class="col-md-3 text-right">Customer Name</div>
+        <div class="col-md-9">{{ doc.customer_name }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-3 text-right">Date</div>
+        <div class="col-md-9">{{ doc.get_formatted("invoice_date") }}</div>
+    </div>
+    <table class="table table-bordered">
+        <tbody>
+            <tr>
+                <th>Sr</th>
+                <th>Item Name</th>
+                <th>Description</th>
+                <th class="text-right">Qty</th>
+                <th class="text-right">Rate</th>
+                <th class="text-right">Amount</th>
+            </tr>
+            {%- for row in doc.items -%}
+            <tr>
+                <td style="width: 3%;">{{ row.idx }}</td>
+                <td style="width: 20%;">
+                    {{ row.item_name }}
+                    {% if row.item_code != row.item_name -%}
+                    <br>Item Code: {{ row.item_code}}
+                    {%- endif %}
+                </td>
+                <td style="width: 37%;">
+                    <div style="border: 0px;">{{ row.description }}</div></td>
+                <td style="width: 10%; text-align: right;">{{ row.qty }} {{ row.uom or row.stock_uom }}</td>
+                <td style="width: 15%; text-align: right;">{{
+                    row.get_formatted("rate", doc) }}</td>
+                <td style="width: 15%; text-align: right;">{{
+                    row.get_formatted("amount", doc) }}</td>
+            </tr>
+            {%- endfor -%}
+        </tbody>
+    </table>`
+Tenga en cuenta que:
+Para obtener valores con formato de fecha y moneda, use, doc.get_formatted("fieldname")
+Para cadenas traducibles, utilice {{ _("This string is translated") }}
+
+Primeros pasos
+Declaraciones {% … %}
+Expresiones {{…}}
+Comentarios {#… #}
+Declaraciones de línea #… ##
