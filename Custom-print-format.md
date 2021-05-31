@@ -2,7 +2,7 @@ Los formatos de impresión se proporcionan en el lado del servidor utilizando el
 
 **# Ejemplo**
 
-`<h3>{{ doc.select_print_heading or "Invoice" }}</h3>
+    
     <div class="row">
         <div class="col-md-3 text-right">Customer Name</div>
         <div class="col-md-9">{{ doc.customer_name }}</div>
@@ -40,13 +40,20 @@ Los formatos de impresión se proporcionan en el lado del servidor utilizando el
             </tr>
             {%- endfor -%}
         </tbody>
-    </table>`
-Tenga en cuenta que:
+    </table>
+
+**Tenga en cuenta que:**
+
 Para obtener valores con formato de fecha y moneda, use, doc.get_formatted("fieldname")
+
 Para cadenas traducibles, utilice {{ _("This string is translated") }}
 
-Primeros pasos
+### **Primeros pasos**
+
 Declaraciones {% … %}
+
 Expresiones {{…}}
+
 Comentarios {#… #}
+
 Declaraciones de línea #… ##
