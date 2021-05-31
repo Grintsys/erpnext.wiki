@@ -100,3 +100,10 @@ Declaraciones de línea #… ##
 	{%- endfor %}
 	</tbody>
     </table>
+
+Para lograr esto solo debemos utilizar el attributo groupby y luego ingresar el fieldname por el cual desea agrupar sus items en la tabla como a continuación:
+
+{% for group in doc.items | groupby("item_code") %}
+
+La documentación completa la puede seguir en el siguiente enlace
+[documentación jinja](https://jinja.palletsprojects.com/en/3.0.x/templates/) 
