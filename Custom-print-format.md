@@ -1,3 +1,9 @@
+### **Confifguración del formato de impresión**
+1. Buscar la lista de formatos de impresión y dar click en nuevo
+1. Asignarle un nombre, doctype y módulo al que va a pertenecer
+1. Marcar como formato personalizado
+1. Seleccionar estándar como si
+
 Los formatos de impresión se proporcionan en el lado del servidor utilizando el lenguaje de plantillas Jinja . Todos los formularios tienen acceso al objeto doc que contiene información sobre el documento que se está formateando. También puede acceder a utilidades comunes a través del módulo frappe. Para aprovechar el soporte al crear un formato de impresión basado en HTML, puede consultar el foro de la comunidad ERPNext o comenzar una nueva publicación para su consulta. Para el estilo, se proporciona Bootstrap CSS Framework y puede disfrutar de la gama completa de clases.
 
 **# Ejemplo**
