@@ -12,7 +12,7 @@ git remote rm upstream
 ```
 ## agregar nuevamente el remote (upstream) nuevamente:
 ```
-git remote add upstream https://github.com/Grintsys/GRINTSYS.Leaf.git
+git remote add upstream https://github.com/Grintsys/erpnext.git
 ```
 ## Hacer fetch del repositorio
 ```
@@ -38,7 +38,7 @@ git remote rm upstream
 ```
 ## agregar nuevamente el remote (upstream) nuevamente
 ```
-git remote add upstream https://github.com/Grintsys/GRINTSYS.Leaf-Develop.git
+git remote add upstream https://github.com/Grintsys/leaf_develop.git
 ```
 ## Hacer fetch del repositorio
 ```
